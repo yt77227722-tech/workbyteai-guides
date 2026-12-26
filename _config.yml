@@ -1,0 +1,10 @@
+title: WorkByte AI Engineering Notes
+description: Practical quick-reference guides, comparison tables, and deployment checklists for LLM serving, AI coding tools, and guardrails.
+url: https://yt77227722-tech.github.io
+baseurl: /workbyteai-guides
+theme: jekyll-theme-cayman
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
